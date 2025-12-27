@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Article preview component</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <figure>
+          <img src="./images/drawers.jpg" alt="" />
+        </figure>
+        <div class="card-body">
+          <article>
+            <h2>
+              Shift the overall look and feel by adding these wonderful touches
+              to furniture in your home
+            </h2>
+            <p>
+              Ever been in a room and felt like something was missing? Perhaps
+              it felt slightly bare and uninviting. I’ve got some simple tips to
+              help you make any room feel complete.
+            </p>
+          </article>
+          <div class="card-footer">
+            <div class="user-profile">
+              <div class="avatar">
+                <img src="./images/avatar-michelle.jpg" alt="" />
+              </div>
+              <div class="user-info">
+                <p class="user-name">Michelle Appleton</p>
+                <time datetime="2020-06-28">28 Jun 2020</time>
+              </div>
+            </div>
+            <div class="share-section" id="shareSection">
+              <button class="share-btn" id="shareBtn">
+                <img src="./images/icon-share.svg" alt="" />
+              </button>
+              <ul class="share-tooltip">
+                <li class="share-txt">Share</li>
+                <li>
+                  <a href="#"
+                    ><img src="./images/icon-facebook.svg" alt=""
+                  /></a>
+                </li>
+                <li>
+                  <a href="#"><img src="./images/icon-twitter.svg" alt="" /></a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><img src="./images/icon-pinterest.svg" alt=""
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by
+        <a href="https://github.com/bahauddinmandal">Bahauddin Mandal</a>.
+      </div>
+    </footer>
+
+    <script>
+      const shareBtn = document.getElementById("shareBtn");
+      const shareSection = document.getElementById("shareSection");
+
+      shareBtn.addEventListener("click", function () {
+        shareSection.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
